@@ -1,0 +1,11 @@
+<svg width="107" height="35" viewBox="0 0 107 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="107" height="35" rx="17.5" fill="#080809"/>
+<g transform="translate(15 7.5)">
+  <path d="M1.18 0.35C0.95 0.59 0.82 0.96 0.82 1.44V18.56C0.82 19.04 0.95 19.41 1.18 19.65L1.24 19.7L10.83 10.11V10V9.89L1.24 0.3L1.18 0.35Z" fill="#32BBFF"/>
+  <path d="M14.03 13.31L10.83 10.11V10V9.89L14.03 6.69L14.1 6.73L17.89 8.88C18.97 9.5 18.97 10.5 17.89 11.12L14.1 13.27L14.03 13.31Z" fill="#FFCE00"/>
+  <path d="M14.1 13.27L10.83 10L1.18 19.65C1.54 20.03 2.13 20.08 2.8 19.7L14.1 13.27Z" fill="#F14336"/>
+  <path d="M14.1 6.73L2.8 0.3C2.13 -0.08 1.54 -0.03 1.18 0.35L10.83 10L14.1 6.73Z" fill="#4CAF50"/>
+</g>
+<text x="40" y="14.5" fill="#FFFFFF" font-family="Poppins, Arial, sans-serif" font-size="6.8" font-weight="700" letter-spacing="0.3">GET IT ON</text>
+<text x="40" y="24.5" fill="#D9D9D9" font-family="Poppins, Arial, sans-serif" font-size="8.6" font-weight="400" letter-spacing="0.2">GOOGLE PLAY</text>
+</svg>

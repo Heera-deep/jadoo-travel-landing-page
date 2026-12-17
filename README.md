@@ -4,7 +4,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-A modern, responsive travel agency landing page built with HTML5 and CSS3. The project showcases responsive web design, CSS animations, reusable styling and interactive UI elements without relying on a frontend framework.
+A modern, responsive single-page travel agency website design built with HTML5 and CSS3. The project showcases responsive web design, CSS animations, reusable styling and interactive UI elements without relying on a frontend framework.
 
 ## Live Demo
 
@@ -62,13 +62,7 @@ The project is deployed on Vercel as a static website.
 
 ## Project Scope
 
-This is a frontend UI demonstration. It does not implement a real travel booking system, payment processing or user authentication.
-
-## Developer
-
-**Heera Singh — Frontend Developer**
-
-[GitHub](https://github.com/Heera-deep)
+This project is a single-page frontend website design and UI demonstration, not a multi-page website or full-stack application. It does not implement a real travel booking system, payment processing or user authentication.
 
 ---
 
